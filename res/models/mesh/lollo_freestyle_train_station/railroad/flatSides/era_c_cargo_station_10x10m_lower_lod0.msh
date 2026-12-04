@@ -14,15 +14,15 @@ return {
 				},
 				position = {
 					count = 408,
-					offset = 4164,
+					offset = 3756,
 				},
 				tangent = {
 					count = 408,
-					offset = 3756,
+					offset = 4572,
 				},
 				uv0 = {
 					count = 408,
-					offset = 4572,
+					offset = 4164,
 				},
 			},
 			materials = {
@@ -37,15 +37,15 @@ return {
 				},
 				position = {
 					count = 720,
-					offset = 6420,
+					offset = 5700,
 				},
 				tangent = {
 					count = 720,
-					offset = 5700,
+					offset = 7140,
 				},
 				uv0 = {
 					count = 720,
-					offset = 7140,
+					offset = 6420,
 				},
 			},
 			materials = {
@@ -60,15 +60,15 @@ return {
 				},
 				position = {
 					count = 96,
-					offset = 8052,
+					offset = 7956,
 				},
 				tangent = {
 					count = 96,
-					offset = 7956,
+					offset = 8148,
 				},
 				uv0 = {
 					count = 96,
-					offset = 8148,
+					offset = 8052,
 				},
 			},
 			materials = {
@@ -83,15 +83,15 @@ return {
 				},
 				position = {
 					count = 48,
-					offset = 8340,
+					offset = 8292,
 				},
 				tangent = {
 					count = 48,
-					offset = 8292,
+					offset = 8388,
 				},
 				uv0 = {
 					count = 48,
-					offset = 8388,
+					offset = 8340,
 				},
 			},
 			materials = {
@@ -108,17 +108,17 @@ return {
 		position = {
 			count = 864,
 			numComp = 3,
-			offset = 868,
+			offset = 420,
 		},
 		tangent = {
 			count = 448,
 			numComp = 4,
-			offset = 420,
+			offset = 2900,
 		},
 		uv0 = {
 			count = 1616,
 			numComp = 2,
-			offset = 1732,
+			offset = 1284,
 		},
 	},
 }
