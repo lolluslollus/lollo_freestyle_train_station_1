@@ -10,19 +10,19 @@ return {
 			indices = {
 				normal = {
 					count = 2208,
-					offset = 10568,
+					offset = 10696,
 				},
 				position = {
 					count = 2208,
-					offset = 8360,
+					offset = 8488,
 				},
 				tangent = {
 					count = 2208,
-					offset = 6152,
+					offset = 6280,
 				},
 				uv0 = {
 					count = 2208,
-					offset = 12776,
+					offset = 12904,
 				},
 			},
 			materials = {
@@ -33,19 +33,19 @@ return {
 			indices = {
 				normal = {
 					count = 72,
-					offset = 15128,
+					offset = 15256,
 				},
 				position = {
 					count = 72,
-					offset = 15056,
+					offset = 15184,
 				},
 				tangent = {
 					count = 72,
-					offset = 14984,
+					offset = 15112,
 				},
 				uv0 = {
 					count = 72,
-					offset = 15200,
+					offset = 15328,
 				},
 			},
 			materials = {
@@ -56,19 +56,19 @@ return {
 			indices = {
 				normal = {
 					count = 24,
-					offset = 15320,
+					offset = 15448,
 				},
 				position = {
 					count = 24,
-					offset = 15296,
+					offset = 15424,
 				},
 				tangent = {
 					count = 24,
-					offset = 15272,
+					offset = 15400,
 				},
 				uv0 = {
 					count = 24,
-					offset = 15344,
+					offset = 15472,
 				},
 			},
 			materials = {
@@ -79,19 +79,19 @@ return {
 			indices = {
 				normal = {
 					count = 48,
-					offset = 15464,
+					offset = 15592,
 				},
 				position = {
 					count = 48,
-					offset = 15416,
+					offset = 15544,
 				},
 				tangent = {
 					count = 48,
-					offset = 15368,
+					offset = 15496,
 				},
 				uv0 = {
 					count = 48,
-					offset = 15512,
+					offset = 15640,
 				},
 			},
 			materials = {
@@ -102,19 +102,19 @@ return {
 			indices = {
 				normal = {
 					count = 72,
-					offset = 15704,
+					offset = 15832,
 				},
 				position = {
 					count = 72,
-					offset = 15632,
+					offset = 15760,
 				},
 				tangent = {
 					count = 72,
-					offset = 15560,
+					offset = 15688,
 				},
 				uv0 = {
 					count = 72,
-					offset = 15776,
+					offset = 15904,
 				},
 			},
 			materials = {
@@ -125,19 +125,19 @@ return {
 			indices = {
 				normal = {
 					count = 240,
-					offset = 16328,
+					offset = 16456,
 				},
 				position = {
 					count = 240,
-					offset = 16088,
+					offset = 16216,
 				},
 				tangent = {
 					count = 240,
-					offset = 15848,
+					offset = 15976,
 				},
 				uv0 = {
 					count = 240,
-					offset = 16568,
+					offset = 16696,
 				},
 			},
 			materials = {
@@ -149,22 +149,22 @@ return {
 		normal = {
 			count = 528,
 			numComp = 3,
-			offset = 2584,
+			offset = 2528,
 		},
 		position = {
-			count = 1752,
+			count = 1776,
 			numComp = 3,
-			offset = 832,
+			offset = 752,
 		},
 		tangent = {
-			count = 832,
+			count = 752,
 			numComp = 4,
 			offset = 0,
 		},
 		uv0 = {
-			count = 3040,
+			count = 3224,
 			numComp = 2,
-			offset = 3112,
+			offset = 3056,
 		},
 	},
 }
