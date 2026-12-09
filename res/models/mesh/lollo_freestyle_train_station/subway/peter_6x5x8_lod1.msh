@@ -9,20 +9,20 @@ return {
 		{
 			indices = {
 				normal = {
-					count = 1056,
-					offset = 5828,
+					count = 2184,
+					offset = 12000,
 				},
 				position = {
-					count = 1056,
-					offset = 4772,
+					count = 2184,
+					offset = 9816,
 				},
 				tangent = {
-					count = 1056,
-					offset = 3716,
+					count = 2184,
+					offset = 7632,
 				},
 				uv0 = {
-					count = 1056,
-					offset = 6884,
+					count = 2184,
+					offset = 14184,
 				},
 			},
 			materials = {
@@ -32,20 +32,20 @@ return {
 		{
 			indices = {
 				normal = {
-					count = 336,
-					offset = 8612,
+					count = 1272,
+					offset = 18912,
 				},
 				position = {
-					count = 336,
-					offset = 8276,
+					count = 1272,
+					offset = 17640,
 				},
 				tangent = {
-					count = 336,
-					offset = 7940,
+					count = 1272,
+					offset = 16368,
 				},
 				uv0 = {
-					count = 336,
-					offset = 8948,
+					count = 1272,
+					offset = 20184,
 				},
 			},
 			materials = {
@@ -56,19 +56,19 @@ return {
 			indices = {
 				normal = {
 					count = 24,
-					offset = 9332,
+					offset = 21504,
 				},
 				position = {
 					count = 24,
-					offset = 9308,
+					offset = 21480,
 				},
 				tangent = {
 					count = 24,
-					offset = 9284,
+					offset = 21456,
 				},
 				uv0 = {
 					count = 24,
-					offset = 9356,
+					offset = 21528,
 				},
 			},
 			materials = {
@@ -79,19 +79,19 @@ return {
 			indices = {
 				normal = {
 					count = 24,
-					offset = 9428,
+					offset = 21600,
 				},
 				position = {
 					count = 24,
-					offset = 9404,
+					offset = 21576,
 				},
 				tangent = {
 					count = 24,
-					offset = 9380,
+					offset = 21552,
 				},
 				uv0 = {
 					count = 24,
-					offset = 9452,
+					offset = 21624,
 				},
 			},
 			materials = {
@@ -101,24 +101,24 @@ return {
 	},
 	vertexAttr = {
 		normal = {
-			count = 420,
+			count = 456,
 			numComp = 3,
-			offset = 1792,
+			offset = 4560,
 		},
 		position = {
-			count = 1296,
+			count = 3312,
 			numComp = 3,
-			offset = 496,
+			offset = 1248,
 		},
 		tangent = {
-			count = 496,
+			count = 1248,
 			numComp = 4,
 			offset = 0,
 		},
 		uv0 = {
-			count = 1504,
+			count = 2616,
 			numComp = 2,
-			offset = 2212,
+			offset = 5016,
 		},
 	},
 }
