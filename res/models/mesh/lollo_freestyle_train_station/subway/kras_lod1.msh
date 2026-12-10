@@ -1,0 +1,98 @@
+function data()
+return {
+	matConfigs = {
+		{ 0, 0, 0, }, 
+	},
+	subMeshes = {
+		{
+			indices = {
+				normal = {
+					count = 1236,
+					offset = 40912,
+				},
+				position = {
+					count = 1236,
+					offset = 37204,
+				},
+				tangent = {
+					count = 1236,
+					offset = 39676,
+				},
+				uv0 = {
+					count = 1236,
+					offset = 38440,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/subway/wall.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 8412,
+					offset = 67384,
+				},
+				position = {
+					count = 8412,
+					offset = 42148,
+				},
+				tangent = {
+					count = 8412,
+					offset = 58972,
+				},
+				uv0 = {
+					count = 8412,
+					offset = 50560,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/subway/stucco.mtl", 
+			},
+		}, {
+			indices = {
+				normal = {
+					count = 24,
+					offset = 75868,
+				},
+				position = {
+					count = 24,
+					offset = 75796,
+				},
+				tangent = {
+					count = 24,
+					offset = 75844,
+				},
+				uv0 = {
+					count = 24,
+					offset = 75820,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/subway/door.mtl", 
+			},
+		}, 
+	},
+	vertexAttr = {
+		normal = {
+			count = 5460,
+			numComp = 3,
+			offset = 31744,
+		},
+		position = {
+			count = 5592,
+			numComp = 3,
+			offset = 0,
+		},
+		tangent = {
+			count = 15232,
+			numComp = 4,
+			offset = 16512,
+		},
+		uv0 = {
+			count = 10920,
+			numComp = 2,
+			offset = 5592,
+		},
+	},
+}
+end
