@@ -2,27 +2,27 @@ function data()
 return {
 	matConfigs = {
 		{
-			0, 0, 0, 0, 0, 0, 
+			0, 0, 0, 0, 0, 0, 0, 
 		}, 
 	},
 	subMeshes = {
 		{
 			indices = {
 				normal = {
-					count = 2328,
-					offset = 6928,
+					count = 2424,
+					offset = 15696,
 				},
 				position = {
-					count = 2328,
-					offset = 13912,
+					count = 2424,
+					offset = 13272,
 				},
 				tangent = {
-					count = 2328,
-					offset = 11584,
+					count = 2424,
+					offset = 10848,
 				},
 				uv0 = {
-					count = 2328,
-					offset = 9256,
+					count = 2424,
+					offset = 18120,
 				},
 			},
 			materials = {
@@ -32,20 +32,20 @@ return {
 		{
 			indices = {
 				normal = {
-					count = 600,
-					offset = 16240,
+					count = 480,
+					offset = 21504,
 				},
 				position = {
-					count = 600,
-					offset = 18040,
+					count = 480,
+					offset = 21024,
 				},
 				tangent = {
-					count = 600,
-					offset = 17440,
+					count = 480,
+					offset = 20544,
 				},
 				uv0 = {
-					count = 600,
-					offset = 16840,
+					count = 480,
+					offset = 21984,
 				},
 			},
 			materials = {
@@ -56,19 +56,19 @@ return {
 			indices = {
 				normal = {
 					count = 24,
-					offset = 18640,
+					offset = 22512,
 				},
 				position = {
 					count = 24,
-					offset = 18712,
+					offset = 22488,
 				},
 				tangent = {
 					count = 24,
-					offset = 18688,
+					offset = 22464,
 				},
 				uv0 = {
 					count = 24,
-					offset = 18664,
+					offset = 22536,
 				},
 			},
 			materials = {
@@ -79,19 +79,19 @@ return {
 			indices = {
 				normal = {
 					count = 24,
-					offset = 18736,
+					offset = 22608,
 				},
 				position = {
 					count = 24,
-					offset = 18808,
+					offset = 22584,
 				},
 				tangent = {
 					count = 24,
-					offset = 18784,
+					offset = 22560,
 				},
 				uv0 = {
 					count = 24,
-					offset = 18760,
+					offset = 22632,
 				},
 			},
 			materials = {
@@ -102,19 +102,19 @@ return {
 			indices = {
 				normal = {
 					count = 24,
-					offset = 18832,
+					offset = 22704,
 				},
 				position = {
 					count = 24,
-					offset = 18904,
+					offset = 22680,
 				},
 				tangent = {
 					count = 24,
-					offset = 18880,
+					offset = 22656,
 				},
 				uv0 = {
 					count = 24,
-					offset = 18856,
+					offset = 22728,
 				},
 			},
 			materials = {
@@ -125,46 +125,69 @@ return {
 			indices = {
 				normal = {
 					count = 240,
-					offset = 18928,
+					offset = 23232,
 				},
 				position = {
 					count = 240,
-					offset = 19648,
+					offset = 22992,
 				},
 				tangent = {
 					count = 240,
-					offset = 19408,
+					offset = 22752,
 				},
 				uv0 = {
 					count = 240,
-					offset = 19168,
+					offset = 23472,
 				},
 			},
 			materials = {
 				"lollo_freestyle_train_station/subway/emissive.mtl", 
 			},
+		},
+		{
+			indices = {
+				normal = {
+					count = 2088,
+					offset = 27888,
+				},
+				position = {
+					count = 2088,
+					offset = 25800,
+				},
+				tangent = {
+					count = 2088,
+					offset = 23712,
+				},
+				uv0 = {
+					count = 2088,
+					offset = 29976,
+				},
+			},
+			materials = {
+				"lollo_freestyle_train_station/subway/marmor.mtl", 
+			},
 		}, 
 	},
 	vertexAttr = {
 		normal = {
-			count = 492,
+			count = 804,
 			numComp = 3,
-			offset = 0,
+			offset = 6316,
 		},
 		position = {
-			count = 3036,
+			count = 4908,
 			numComp = 3,
-			offset = 3892,
+			offset = 1408,
 		},
 		tangent = {
-			count = 528,
+			count = 1408,
 			numComp = 4,
-			offset = 3364,
+			offset = 0,
 		},
 		uv0 = {
-			count = 2872,
+			count = 3728,
 			numComp = 2,
-			offset = 492,
+			offset = 7120,
 		},
 	},
 }
